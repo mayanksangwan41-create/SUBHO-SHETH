@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="studioBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#eff6ff"/>
+      <stop offset="70%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+    <linearGradient id="petClear" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#bfdbfe" stop-opacity="0.72"/>
+      <stop offset="30%" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="65%" stop-color="#dbeafe" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="capBlue" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#1e40af"/>
+    </linearGradient>
+    <filter id="dropShadow" x="-15%" y="-10%" width="130%" height="125%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#1e3a8a" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#studioBg)"/>
+  <rect x="190" y="28" width="420" height="34" rx="17" fill="#1e40af"/>
+  <text x="400" y="50" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1">TRANSPARENT PET BOTTLES • 250ML TO 2 LITRE</text>
+
+  <!-- Pedestal -->
+  <rect x="70" y="395" width="660" height="20" rx="10" fill="#bfdbfe" opacity="0.65"/>
+  <rect x="70" y="388" width="660" height="12" rx="6" fill="#ffffff" stroke="#93c5fd" stroke-width="1"/>
+
+  <!-- 250ml Slim Ribbed -->
+  <g transform="translate(125, 215)" filter="url(#dropShadow)">
+    <rect x="20" y="0" width="22" height="12" rx="3" fill="url(#capBlue)"/>
+    <path d="M22,12 L40,12 L42,26 Q54,36 54,54 L54,158 Q54,172 42,172 L20,172 Q8,172 8,158 L8,54 Q8,36 20,26 Z" fill="url(#petClear)" stroke="#3b82f6" stroke-width="1.5"/>
+    <line x1="10" y1="82" x2="52" y2="82" stroke="#60a5fa" stroke-width="1.3"/>
+    <line x1="10" y1="95" x2="52" y2="95" stroke="#60a5fa" stroke-width="1.3"/>
+    <line x1="10" y1="108" x2="52" y2="108" stroke="#60a5fa" stroke-width="1.3"/>
+    <rect x="18" y="40" width="7" height="115" rx="3.5" fill="#ffffff" opacity="0.5"/>
+    <text x="31" y="198" text-anchor="middle" fill="#1e3a8a" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700">250ml</text>
+  </g>
+
+  <!-- 500ml Ergonomic Grip -->
+  <g transform="translate(265, 175)" filter="url(#dropShadow)">
+    <rect x="23" y="0" width="26" height="14" rx="3" fill="url(#capBlue)"/>
+    <path d="M25,14 L47,14 L49,32 Q65,46 65,68 L65,194 Q65,212 50,212 L22,212 Q7,212 7,194 L7,68 Q7,46 23,32 Z" fill="url(#petClear)" stroke="#2563eb" stroke-width="1.5"/>
+    <path d="M9,105 Q17,114 9,123 M63,105 Q55,114 63,123" fill="none" stroke="#3b82f6" stroke-width="1.5"/>
+    <line x1="10" y1="142" x2="62" y2="142" stroke="#60a5fa" stroke-width="1.3"/>
+    <line x1="10" y1="156" x2="62" y2="156" stroke="#60a5fa" stroke-width="1.3"/>
+    <rect x="19" y="52" width="9" height="140" rx="4.5" fill="#ffffff" opacity="0.52"/>
+    <text x="36" y="238" text-anchor="middle" fill="#1e3a8a" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700">500ml</text>
+  </g>
+
+  <!-- 1 Litre Classic -->
+  <g transform="translate(425, 130)" filter="url(#dropShadow)">
+    <rect x="26" y="0" width="30" height="16" rx="4" fill="url(#capBlue)"/>
+    <path d="M28,16 L54,16 L56,36 Q76,54 76,80 L76,236 Q76,257 58,257 L24,257 Q6,257 6,236 L6,80 Q6,54 26,36 Z" fill="url(#petClear)" stroke="#2563eb" stroke-width="1.6"/>
+    <line x1="9" y1="120" x2="73" y2="120" stroke="#60a5fa" stroke-width="1.4"/>
+    <line x1="9" y1="138" x2="73" y2="138" stroke="#60a5fa" stroke-width="1.4"/>
+    <line x1="9" y1="185" x2="73" y2="185" stroke="#60a5fa" stroke-width="1.4"/>
+    <rect x="20" y="65" width="11" height="165" rx="5.5" fill="#ffffff" opacity="0.52"/>
+    <text x="41" y="283" text-anchor="middle" fill="#1e3a8a" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700">1 Litre</text>
+  </g>
+
+  <!-- 2 Litre Square / Ribbed -->
+  <g transform="translate(590, 108)" filter="url(#dropShadow)">
+    <rect x="30" y="0" width="32" height="16" rx="4" fill="url(#capBlue)"/>
+    <path d="M32,16 L60,16 L63,40 Q86,58 86,88 L86,256 Q86,279 65,279 L27,279 Q6,279 6,256 L6,88 Q6,58 29,40 Z" fill="url(#petClear)" stroke="#1d4ed8" stroke-width="1.7"/>
+    <rect x="15" y="96" width="62" height="72" rx="6" fill="none" stroke="#3b82f6" stroke-width="1.4" stroke-dasharray="4 2"/>
+    <line x1="9" y1="200" x2="83" y2="200" stroke="#60a5fa" stroke-width="1.4"/>
+    <line x1="9" y1="218" x2="83" y2="218" stroke="#60a5fa" stroke-width="1.4"/>
+    <rect x="20" y="72" width="12" height="180" rx="6" fill="#ffffff" opacity="0.52"/>
+    <text x="46" y="305" text-anchor="middle" fill="#1e3a8a" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700">2 Litre</text>
+  </g>
+</svg>

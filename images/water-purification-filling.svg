@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="fillBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#eff6ff"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+    <linearGradient id="tankGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#cbd5e1"/>
+      <stop offset="40%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="waterFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#93c5fd" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#2563eb" stop-opacity="0.9"/>
+    </linearGradient>
+    <filter id="fillShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#fillBg)"/>
+  <rect x="175" y="28" width="450" height="34" rx="17" fill="#1e40af"/>
+  <text x="400" y="50" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2">WATER FILTRATION, FILLING &amp; CUSTOM LABELLING</text>
+
+  <!-- Purification Tanks (Left) -->
+  <g transform="translate(55, 115)" filter="url(#fillShadow)">
+    <rect x="0" y="35" width="54" height="190" rx="22" fill="url(#tankGrad)" stroke="#475569" stroke-width="1.8"/>
+    <rect x="10" y="18" width="34" height="18" rx="4" fill="#1e40af"/>
+    <text x="27" y="135" text-anchor="middle" fill="#1e3a8a" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="700">FILTER</text>
+
+    <rect x="74" y="35" width="54" height="190" rx="22" fill="url(#tankGrad)" stroke="#475569" stroke-width="1.8"/>
+    <rect x="84" y="18" width="34" height="18" rx="4" fill="#1e40af"/>
+    <text x="101" y="135" text-anchor="middle" fill="#1e3a8a" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="700">RO / UV</text>
+
+    <!-- Connecting Pipe -->
+    <path d="M128,70 L205,70" stroke="#2563eb" stroke-width="8" stroke-linecap="round"/>
+  </g>
+
+  <!-- Filling & Capping Machine (Center) -->
+  <g transform="translate(260, 125)" filter="url(#fillShadow)">
+    <rect x="0" y="0" width="235" height="215" rx="12" fill="url(#tankGrad)" stroke="#475569" stroke-width="2"/>
+    <rect x="0" y="0" width="235" height="34" rx="10" fill="#1e40af"/>
+    <text x="117" y="21" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="700">RINSE • FILL • CAP LINE</text>
+    <rect x="18" y="48" width="199" height="124" rx="8" fill="#dbeafe" fill-opacity="0.5" stroke="#3b82f6" stroke-width="1.5"/>
+
+    <!-- Filling Nozzles & Bottles -->
+    <g transform="translate(36, 56)">
+      <rect x="14" y="0" width="8" height="22" fill="#475569"/>
+      <path d="M6,24 L30,24 L34,38 L34,102 Q34,108 28,108 L8,108 Q2,108 2,102 L2,38 Z" fill="#ffffff" fill-opacity="0.85" stroke="#2563eb" stroke-width="1.3"/>
+      <rect x="4" y="54" width="28" height="52" rx="3" fill="url(#waterFill)"/>
+
+      <rect x="74" y="0" width="8" height="22" fill="#475569"/>
+      <path d="M66,24 L90,24 L94,38 L94,102 Q94,108 88,108 L68,108 Q62,108 62,102 L62,38 Z" fill="#ffffff" fill-opacity="0.85" stroke="#2563eb" stroke-width="1.3"/>
+      <rect x="64" y="48" width="28" height="58" rx="3" fill="url(#waterFill)"/>
+
+      <rect x="134" y="0" width="8" height="22" fill="#475569"/>
+      <rect x="131" y="16" width="14" height="8" rx="2" fill="#1e40af"/>
+      <path d="M126,24 L150,24 L154,38 L154,102 Q154,108 148,108 L128,108 Q122,108 122,102 L122,38 Z" fill="#ffffff" fill-opacity="0.85" stroke="#2563eb" stroke-width="1.3"/>
+      <rect x="124" y="44" width="28" height="62" rx="3" fill="url(#waterFill)"/>
+    </g>
+    <text x="117" y="198" text-anchor="middle" fill="#1e3a8a" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="700">HYGIENIC SEALING</text>
+  </g>
+
+  <!-- Custom Labelling Unit (Right) -->
+  <g transform="translate(530, 145)" filter="url(#fillShadow)">
+    <rect x="0" y="0" width="210" height="195" rx="12" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+    <rect x="0" y="0" width="210" height="34" rx="10" fill="#2563eb"/>
+    <text x="105" y="21" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="700">CUSTOM BRAND LABELLER</text>
+
+    <!-- Labelled Sample Bottles -->
+    <g transform="translate(36, 52)">
+      <rect x="14" y="0" width="16" height="9" rx="2" fill="#1e40af"/>
+      <path d="M13,9 L31,9 L36,24 L36,104 Q36,112 28,112 L16,112 Q8,112 8,104 L8,24 Z" fill="#eff6ff" stroke="#2563eb" stroke-width="1.4"/>
+      <rect x="9" y="48" width="26" height="36" fill="#1e40af"/>
+      <text x="22" y="65" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="5.5" font-weight="700">HOTEL</text>
+      <text x="22" y="74" text-anchor="middle" fill="#93c5fd" font-family="Inter, Arial, sans-serif" font-size="5" font-weight="700">ROYAL</text>
+    </g>
+    <g transform="translate(120, 52)">
+      <rect x="14" y="0" width="16" height="9" rx="2" fill="#1e40af"/>
+      <path d="M13,9 L31,9 L36,24 L36,104 Q36,112 28,112 L16,112 Q8,112 8,104 L8,24 Z" fill="#eff6ff" stroke="#2563eb" stroke-width="1.4"/>
+      <rect x="9" y="48" width="26" height="36" fill="#0f172a"/>
+      <text x="22" y="65" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="5" font-weight="700">YOUR</text>
+      <text x="22" y="74" text-anchor="middle" fill="#60a5fa" font-family="Inter, Arial, sans-serif" font-size="5" font-weight="700">BRAND</text>
+    </g>
+  </g>
+
+  <!-- Conveyor Base -->
+  <rect x="40" y="340" width="720" height="22" rx="6" fill="#1e293b"/>
+  <rect x="40" y="344" width="720" height="5" fill="#3b82f6"/>
+  <rect x="80" y="362" width="14" height="90" fill="#475569"/>
+  <rect x="380" y="362" width="14" height="90" fill="#475569"/>
+  <rect x="690" y="362" width="14" height="90" fill="#475569"/>
+</svg>

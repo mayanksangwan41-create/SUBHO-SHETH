@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bgWall" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#eff6ff"/>
+      <stop offset="60%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+    <linearGradient id="steelGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="40%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+    <linearGradient id="machineBlue" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+    <linearGradient id="petBottle" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#bae6fd" stop-opacity="0.85"/>
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0.75"/>
+    </linearGradient>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#0f172a" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bgWall)"/>
+  <rect x="0" y="0" width="800" height="36" fill="#1e3a8a"/>
+  <rect x="80" y="10" width="150" height="8" rx="4" fill="#ffffff" opacity="0.9"/>
+  <rect x="325" y="10" width="150" height="8" rx="4" fill="#ffffff" opacity="0.9"/>
+  <rect x="570" y="10" width="150" height="8" rx="4" fill="#ffffff" opacity="0.9"/>
+
+  <rect x="210" y="54" width="380" height="34" rx="17" fill="#1e40af" filter="url(#softShadow)"/>
+  <text x="400" y="75" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2">SUBHO SHETH • PET BOTTLE MANUFACTURING</text>
+
+  <polygon points="0,365 800,365 800,500 0,500" fill="#cbd5e1"/>
+  <line x1="0" y1="365" x2="800" y2="365" stroke="#2563eb" stroke-width="3"/>
+
+  <!-- Preform Feeder -->
+  <g filter="url(#softShadow)">
+    <polygon points="55,145 155,145 135,235 75,235" fill="url(#steelGrad)" stroke="#64748b" stroke-width="1.5"/>
+    <rect x="75" y="235" width="60" height="130" rx="4" fill="url(#steelGrad)" stroke="#64748b" stroke-width="1.5"/>
+    <rect x="85" y="115" width="40" height="30" rx="4" fill="url(#machineBlue)"/>
+    <text x="105" y="260" text-anchor="middle" fill="#1e3a8a" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="700">PREFORMS</text>
+    <path d="M135,220 L195,220" stroke="#475569" stroke-width="8" stroke-linecap="round"/>
+  </g>
+
+  <!-- Heating Oven -->
+  <g filter="url(#softShadow)">
+    <rect x="190" y="175" width="165" height="190" rx="10" fill="url(#steelGrad)" stroke="#475569" stroke-width="2"/>
+    <rect x="190" y="175" width="165" height="30" rx="8" fill="url(#machineBlue)"/>
+    <text x="272" y="194" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="700">PREFORM HEATING</text>
+    <rect x="208" y="220" width="128" height="72" rx="6" fill="#1e293b" stroke="#94a3b8" stroke-width="2"/>
+    <rect x="214" y="228" width="116" height="12" rx="3" fill="#f97316" opacity="0.9"/>
+    <g fill="#fdba74" stroke="#f97316" stroke-width="1">
+      <rect x="225" y="246" width="10" height="34" rx="5"/>
+      <rect x="247" y="246" width="10" height="34" rx="5"/>
+      <rect x="269" y="246" width="10" height="34" rx="5"/>
+      <rect x="291" y="246" width="10" height="34" rx="5"/>
+      <rect x="313" y="246" width="10" height="34" rx="5"/>
+    </g>
+    <rect x="210" y="308" width="124" height="38" rx="4" fill="#0f172a"/>
+    <text x="272" y="331" text-anchor="middle" fill="#38bdf8" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="700">THERMAL CONDITIONING</text>
+  </g>
+
+  <!-- Blow Molding Unit -->
+  <g filter="url(#softShadow)">
+    <rect x="375" y="120" width="235" height="245" rx="12" fill="url(#steelGrad)" stroke="#475569" stroke-width="2"/>
+    <rect x="375" y="120" width="235" height="36" rx="10" fill="url(#machineBlue)"/>
+    <text x="492" y="143" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700">PET BLOW MOLDING UNIT</text>
+    <rect x="395" y="170" width="195" height="128" rx="8" fill="#dbeafe" fill-opacity="0.45" stroke="#3b82f6" stroke-width="2"/>
+    <g>
+      <rect x="418" y="176" width="10" height="32" fill="#64748b"/>
+      <rect x="463" y="176" width="10" height="32" fill="#64748b"/>
+      <rect x="508" y="176" width="10" height="32" fill="#64748b"/>
+      <rect x="553" y="176" width="10" height="32" fill="#64748b"/>
+      <path d="M416,208 L430,208 L435,222 L435,282 Q435,288 429,288 L417,288 Q411,288 411,282 L411,222 Z" fill="url(#petBottle)" stroke="#2563eb" stroke-width="1.2"/>
+      <path d="M461,208 L475,208 L480,222 L480,282 Q480,288 474,288 L462,288 Q456,288 456,282 L456,222 Z" fill="url(#petBottle)" stroke="#2563eb" stroke-width="1.2"/>
+      <path d="M506,208 L520,208 L525,222 L525,282 Q525,288 519,288 L507,288 Q501,288 501,282 L501,222 Z" fill="url(#petBottle)" stroke="#2563eb" stroke-width="1.2"/>
+      <path d="M551,208 L565,208 L570,222 L570,282 Q570,288 564,288 L552,288 Q546,288 546,282 L546,222 Z" fill="url(#petBottle)" stroke="#2563eb" stroke-width="1.2"/>
+    </g>
+    <rect x="395" y="310" width="195" height="42" rx="6" fill="#1e3a8a"/>
+    <text x="492" y="330" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="700">250ml • 500ml • 1L • 2L</text>
+    <text x="492" y="344" text-anchor="middle" fill="#93c5fd" font-family="Inter, Arial, sans-serif" font-size="8.5">CLEANROOM BOTTLE FORMING</text>
+  </g>
+
+  <!-- Control Panel -->
+  <g filter="url(#softShadow)">
+    <rect x="635" y="165" width="130" height="200" rx="8" fill="url(#steelGrad)" stroke="#475569" stroke-width="2"/>
+    <rect x="647" y="180" width="106" height="68" rx="5" fill="#0f172a" stroke="#2563eb" stroke-width="2"/>
+    <text x="700" y="202" text-anchor="middle" fill="#60a5fa" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="700">CONTROL PANEL</text>
+    <text x="700" y="224" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="800">CHARKHI UNIT</text>
+    <circle cx="672" cy="272" r="6" fill="#22c55e"/>
+    <circle cx="700" cy="272" r="6" fill="#3b82f6"/>
+    <circle cx="728" cy="272" r="6" fill="#3b82f6"/>
+    <rect x="660" y="294" width="80" height="42" rx="4" fill="#1e40af"/>
+    <text x="700" y="319" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="700">AUTO MODE</text>
+  </g>
+
+  <!-- Output Conveyor -->
+  <g filter="url(#softShadow)">
+    <rect x="35" y="395" width="730" height="24" rx="6" fill="#1e293b"/>
+    <rect x="35" y="399" width="730" height="6" fill="#3b82f6"/>
+    <rect x="85" y="419" width="14" height="56" fill="#475569"/>
+    <rect x="305" y="419" width="14" height="56" fill="#475569"/>
+    <rect x="525" y="419" width="14" height="56" fill="#475569"/>
+    <rect x="705" y="419" width="14" height="56" fill="#475569"/>
+    <g transform="translate(80, 326)">
+      <g id="conveyorBottle">
+        <rect x="8" y="0" width="12" height="7" rx="2" fill="#2563eb"/>
+        <path d="M8,7 L20,7 L25,20 L25,64 Q25,69 20,69 L8,69 Q3,69 3,64 L3,20 Z" fill="url(#petBottle)" stroke="#3b82f6" stroke-width="1"/>
+        <line x1="4" y1="34" x2="24" y2="34" stroke="#93c5fd" stroke-width="1"/>
+        <line x1="4" y1="42" x2="24" y2="42" stroke="#93c5fd" stroke-width="1"/>
+      </g>
+      <use href="#conveyorBottle" x="52"/>
+      <use href="#conveyorBottle" x="104"/>
+      <use href="#conveyorBottle" x="156"/>
+      <use href="#conveyorBottle" x="208"/>
+      <use href="#conveyorBottle" x="260"/>
+      <use href="#conveyorBottle" x="312"/>
+      <use href="#conveyorBottle" x="364"/>
+      <use href="#conveyorBottle" x="416"/>
+      <use href="#conveyorBottle" x="468"/>
+      <use href="#conveyorBottle" x="520"/>
+      <use href="#conveyorBottle" x="572"/>
+      <use href="#conveyorBottle" x="624"/>
+    </g>
+  </g>
+</svg>

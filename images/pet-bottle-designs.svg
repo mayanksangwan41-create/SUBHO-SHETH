@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="studioBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#eff6ff"/>
+      <stop offset="70%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+    <linearGradient id="petClear" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#bfdbfe" stop-opacity="0.7"/>
+      <stop offset="30%" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="65%" stop-color="#dbeafe" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0.7"/>
+    </linearGradient>
+    <linearGradient id="preformGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#93c5fd" stop-opacity="0.85"/>
+      <stop offset="45%" stop-color="#eff6ff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="capBlue" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#1e40af"/>
+    </linearGradient>
+    <filter id="dropShadow" x="-15%" y="-10%" width="130%" height="125%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#1e3a8a" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#studioBg)"/>
+  <!-- Subtle technical blueprint grid -->
+  <g stroke="#bfdbfe" stroke-width="0.7" opacity="0.5">
+    <line x1="0" y1="80" x2="800" y2="80"/>
+    <line x1="0" y1="160" x2="800" y2="160"/>
+    <line x1="0" y1="240" x2="800" y2="240"/>
+    <line x1="0" y1="320" x2="800" y2="320"/>
+    <line x1="160" y1="0" x2="160" y2="500"/>
+    <line x1="320" y1="0" x2="320" y2="500"/>
+    <line x1="480" y1="0" x2="480" y2="500"/>
+    <line x1="640" y1="0" x2="640" y2="500"/>
+  </g>
+
+  <!-- Studio Pedestal -->
+  <rect x="40" y="395" width="720" height="22" rx="11" fill="#bfdbfe" opacity="0.6"/>
+  <rect x="40" y="388" width="720" height="12" rx="6" fill="#ffffff" stroke="#93c5fd" stroke-width="1"/>
+
+  <!-- Header Badge -->
+  <rect x="210" y="28" width="380" height="34" rx="17" fill="#1e40af"/>
+  <text x="400" y="50" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1">PRECISION PET PREFORMS &amp; BLOWN BOTTLE DESIGNS</text>
+
+  <!-- PET Preforms (Left Group) -->
+  <g transform="translate(65, 250)" filter="url(#dropShadow)">
+    <text x="42" y="-18" text-anchor="middle" fill="#1e3a8a" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700">PET PREFORMS</text>
+    <!-- 12g Preform -->
+    <rect x="8" y="40" width="16" height="8" rx="2" fill="#2563eb"/>
+    <path d="M9,48 L23,48 L23,115 Q23,128 16,128 Q9,128 9,115 Z" fill="url(#preformGrad)" stroke="#2563eb" stroke-width="1"/>
+    <!-- 18g Preform -->
+    <rect x="34" y="22" width="18" height="9" rx="2" fill="#1d4ed8"/>
+    <path d="M35,31 L51,31 L51,114 Q51,128 43,128 Q35,128 35,114 Z" fill="url(#preformGrad)" stroke="#1d4ed8" stroke-width="1"/>
+    <!-- 28g Preform -->
+    <rect x="62" y="6" width="20" height="10" rx="2" fill="#1e40af"/>
+    <path d="M63,16 L81,16 L81,113 Q81,128 72,128 Q63,128 63,113 Z" fill="url(#preformGrad)" stroke="#1e40af" stroke-width="1"/>
+    <text x="45" y="162" text-anchor="middle" fill="#475569" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600">12g • 18g • 28g • 42g</text>
+  </g>
+
+  <!-- 250ml Slim Bottle -->
+  <g transform="translate(205, 215)" filter="url(#dropShadow)">
+    <rect x="20" y="0" width="22" height="12" rx="3" fill="url(#capBlue)"/>
+    <path d="M22,12 L40,12 L42,26 Q54,36 54,54 L54,158 Q54,172 42,172 L20,172 Q8,172 8,158 L8,54 Q8,36 20,26 Z" fill="url(#petClear)" stroke="#3b82f6" stroke-width="1.4"/>
+    <line x1="10" y1="82" x2="52" y2="82" stroke="#60a5fa" stroke-width="1.2"/>
+    <line x1="10" y1="95" x2="52" y2="95" stroke="#60a5fa" stroke-width="1.2"/>
+    <line x1="10" y1="108" x2="52" y2="108" stroke="#60a5fa" stroke-width="1.2"/>
+    <rect x="18" y="40" width="7" height="115" rx="3.5" fill="#ffffff" opacity="0.45"/>
+    <text x="31" y="198" text-anchor="middle" fill="#1e3a8a" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700">250ml</text>
+  </g>
+
+  <!-- 500ml Ribbed Ergonomic Bottle -->
+  <g transform="translate(290, 175)" filter="url(#dropShadow)">
+    <rect x="23" y="0" width="26" height="14" rx="3" fill="url(#capBlue)"/>
+    <path d="M25,14 L47,14 L49,32 Q65,46 65,68 L65,194 Q65,212 50,212 L22,212 Q7,212 7,194 L7,68 Q7,46 23,32 Z" fill="url(#petClear)" stroke="#2563eb" stroke-width="1.5"/>
+    <!-- Waist grip contour -->
+    <path d="M9,105 Q17,114 9,123 M63,105 Q55,114 63,123" fill="none" stroke="#3b82f6" stroke-width="1.5"/>
+    <line x1="10" y1="142" x2="62" y2="142" stroke="#60a5fa" stroke-width="1.2"/>
+    <line x1="10" y1="156" x2="62" y2="156" stroke="#60a5fa" stroke-width="1.2"/>
+    <rect x="19" y="52" width="9" height="140" rx="4.5" fill="#ffffff" opacity="0.5"/>
+    <text x="36" y="238" text-anchor="middle" fill="#1e3a8a" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700">500ml</text>
+  </g>
+
+  <!-- 1 Litre Classic Cylindrical Bottle -->
+  <g transform="translate(388, 130)" filter="url(#dropShadow)">
+    <rect x="26" y="0" width="30" height="16" rx="4" fill="url(#capBlue)"/>
+    <path d="M28,16 L54,16 L56,36 Q76,54 76,80 L76,236 Q76,257 58,257 L24,257 Q6,257 6,236 L6,80 Q6,54 26,36 Z" fill="url(#petClear)" stroke="#2563eb" stroke-width="1.6"/>
+    <line x1="9" y1="120" x2="73" y2="120" stroke="#60a5fa" stroke-width="1.4"/>
+    <line x1="9" y1="138" x2="73" y2="138" stroke="#60a5fa" stroke-width="1.4"/>
+    <line x1="9" y1="185" x2="73" y2="185" stroke="#60a5fa" stroke-width="1.4"/>
+    <line x1="9" y1="203" x2="73" y2="203" stroke="#60a5fa" stroke-width="1.4"/>
+    <rect x="20" y="65" width="11" height="165" rx="5.5" fill="#ffffff" opacity="0.5"/>
+    <text x="41" y="283" text-anchor="middle" fill="#1e3a8a" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700">1 Litre</text>
+  </g>
+
+  <!-- 2 Litre Square / Ribbed Bottle -->
+  <g transform="translate(498, 108)" filter="url(#dropShadow)">
+    <rect x="30" y="0" width="32" height="16" rx="4" fill="url(#capBlue)"/>
+    <path d="M32,16 L60,16 L63,40 Q86,58 86,88 L86,256 Q86,279 65,279 L27,279 Q6,279 6,256 L6,88 Q6,58 29,40 Z" fill="url(#petClear)" stroke="#1d4ed8" stroke-width="1.7"/>
+    <rect x="15" y="96" width="62" height="72" rx="6" fill="none" stroke="#3b82f6" stroke-width="1.4" stroke-dasharray="4 2"/>
+    <line x1="9" y1="200" x2="83" y2="200" stroke="#60a5fa" stroke-width="1.4"/>
+    <line x1="9" y1="218" x2="83" y2="218" stroke="#60a5fa" stroke-width="1.4"/>
+    <rect x="20" y="72" width="12" height="180" rx="6" fill="#ffffff" opacity="0.5"/>
+    <text x="46" y="305" text-anchor="middle" fill="#1e3a8a" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700">2 Litre</text>
+  </g>
+
+  <!-- 5 Litre Heavy-Duty Handle Jar -->
+  <g transform="translate(615, 130)" filter="url(#dropShadow)">
+    <rect x="38" y="0" width="44" height="18" rx="5" fill="url(#capBlue)"/>
+    <path d="M40,18 L80,18 L85,42 Q112,62 112,92 L112,232 Q112,257 86,257 L34,257 Q8,257 8,232 L8,92 Q8,62 35,42 Z" fill="url(#petClear)" stroke="#1e40af" stroke-width="1.8"/>
+    <!-- Molded Carry Handle -->
+    <path d="M112,95 Q134,95 134,132 Q134,170 112,170" fill="none" stroke="#2563eb" stroke-width="10" stroke-linecap="round"/>
+    <path d="M112,95 Q134,95 134,132 Q134,170 112,170" fill="none" stroke="#dbeafe" stroke-width="4" stroke-linecap="round"/>
+    <line x1="12" y1="125" x2="108" y2="125" stroke="#60a5fa" stroke-width="1.5"/>
+    <line x1="12" y1="185" x2="108" y2="185" stroke="#60a5fa" stroke-width="1.5"/>
+    <rect x="24" y="68" width="14" height="165" rx="7" fill="#ffffff" opacity="0.45"/>
+    <text x="60" y="283" text-anchor="middle" fill="#1e3a8a" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700">5 Litre Jar</text>
+  </g>
+</svg>
